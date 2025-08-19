@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item android:id="@+id/opt_Check"
+        android:icon="@drawable/baseline_search_24"
+        app:showAsAction="ifRoom"
+        android:title="Check"/>
+    <item android:id="@+id/opt_Update"
+        android:icon="@drawable/baseline_system_security_update_good_24"
+        app:showAsAction="collapseActionView"
+        android:title="Update"/>
+    <item android:id="@+id/opt_View"
+        android:icon="@drawable/baseline_home_24"
+        app:showAsAction="collapseActionView"
+        android:title="View"/>
+    <item android:id="@+id/opt_UpdateData"
+        android:icon="@drawable/baseline_home_24"
+        app:showAsAction="collapseActionView"
+        android:title="Edit"/>
+
+    <item android:id="@+id/opt_Add"
+        android:icon="@drawable/baseline_add_24"
+        app:showAsAction="collapseActionView"
+        android:title="Add"/>
+
+</menu>
